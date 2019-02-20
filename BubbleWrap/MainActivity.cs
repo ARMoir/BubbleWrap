@@ -12,7 +12,7 @@ using Android.Gms.Ads;
 
 namespace BubbleWrap
 {
-    [Activity(Label = "BubbleWrap", MainLauncher = true, Icon = "@drawable/ic_launcher", ScreenOrientation = ScreenOrientation.Portrait)]
+    [Activity(Label = "BubbleWrap", MainLauncher = true, Icon = "@drawable/ic_launcher", ConfigurationChanges = Android.Content.PM.ConfigChanges.Orientation | Android.Content.PM.ConfigChanges.ScreenSize, ParentActivity = typeof(MainActivity))]
     public class MainActivity : Activity
     {
 
