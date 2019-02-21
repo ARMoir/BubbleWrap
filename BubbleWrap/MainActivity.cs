@@ -12,7 +12,7 @@ using Android.Gms.Ads;
 
 namespace BubbleWrap
 {
-    [Activity(Label = "BubbleWrap", MainLauncher = true, Icon = "@drawable/ic_launcher", ConfigurationChanges = Android.Content.PM.ConfigChanges.Orientation | Android.Content.PM.ConfigChanges.ScreenSize, ParentActivity = typeof(MainActivity))]
+    [Activity(Label = "BubbleWrap", MainLauncher = true, Icon = "@drawable/ic_launcher", ScreenOrientation = ScreenOrientation.Portrait)]
     public class MainActivity : Activity
     {
 
@@ -1826,24 +1826,23 @@ namespace BubbleWrap
 
                     int PickPop = rnd.Next(1, 4);
 
-                    if (PickPop == 1)
+                    switch (PickPop)
                     {
-                        PopSound = Pop1;
-                    }
+                        case 1:
+                            PopSound = Pop1;
+                            break;
 
-                    if (PickPop == 2)
-                    {
-                        PopSound = Pop2;
-                    }
+                        case 2:
+                            PopSound = Pop2;
+                            break;
 
-                    if (PickPop == 3)
-                    {
-                        PopSound = Pop3;
-                    }
+                        case 3:
+                            PopSound = Pop3;
+                            break;
 
-                    if (PickPop == 4)
-                    {
-                        PopSound = Pop4;
+                        case 4:
+                            PopSound = Pop4;
+                            break;
                     }
 
                     PopSound.Start();
