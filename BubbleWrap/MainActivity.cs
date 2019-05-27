@@ -678,11 +678,11 @@ namespace BubbleWrap
             double fpc = fw * 100 / 20;
             fpc = Math.Round(fpc * 100) / 100;
             int SizeText = Convert.ToInt32(fpc);
-            SizeText = 42 - SizeText;
-            if (SizeText < 24)
-            {
-                SizeText = 24;
-            }
+            SizeText = 38 - SizeText;//42
+            //if (SizeText < 24)
+            //{
+            //    SizeText = 24;
+            //}
 
             PoppedCountView.TextSize = SizeText;
             PercentView.TextSize = SizeText;
