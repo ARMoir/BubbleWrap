@@ -9,6 +9,8 @@ using Android.Content.PM;
 using Android.Views;
 using Xamarin.Forms;
 using Android.Gms.Ads;
+using Xamarin.Essentials;
+using System.IO;
 
 namespace BubbleWrap
 {
@@ -280,8 +282,10 @@ namespace BubbleWrap
         public static bool SoundBool = true;
         public static bool VibrateBool = true;
         public static int PoppedCount = 0;
+        public static int Total = 260;
         public static double PoppedPercent = 0;
         public Random rnd = new Random();
+        public static string HiScore;
 
         //Top Menu
         /// <summary>
@@ -304,10 +308,10 @@ namespace BubbleWrap
 
             if (MenuItem == "About")
             {
-
+                var Version = AppInfo.VersionString;
                 Android.App.AlertDialog.Builder builder = new Android.App.AlertDialog.Builder(this);
                 builder.SetTitle("About BubbleWrap");
-                builder.SetMessage("Created by Alex Moir" + (Char)10 + "AlexRMoir@Gmail.com" + (Char)10);
+                builder.SetMessage(Version + (Char)10 + "Created by Alex Moir" + (Char)10 + "Alex@Moir.pw" + (Char)10);
                 Android.App.AlertDialog dialog = builder.Create();
                 dialog.Show();
             }
@@ -655,6 +659,7 @@ namespace BubbleWrap
 
             TextView PoppedCountView = FindViewById<TextView>(Resource.Id.PoppedCountView);
             TextView PercentView = FindViewById<TextView>(Resource.Id.PercentView);
+            TextView HiScoreView = FindViewById<TextView>(Resource.Id.HiScoreView);
             Chronometer chronometer1 = FindViewById<Chronometer>(Resource.Id.chronometer1);
 
             //Ads
@@ -1252,7 +1257,22 @@ namespace BubbleWrap
             MediaPlayer Inflate = MediaPlayer.Create(this, Resource.Drawable.Inflate);
 
             //Set Vibrate
-            Vibrator Vibrate = (Vibrator)this.ApplicationContext.GetSystemService(Context.VibratorService);
+            //Vibrator Vibrate = (Vibrator)this.ApplicationContext.GetSystemService(Context.VibratorService);
+
+            //HiScore
+            string path = Android.App.Application.Context.FilesDir.Path;
+            var filePath = System.IO.Path.Combine(path, "HiScore.txt");
+            //System.IO.File.WriteAllText(filePath, "9999");
+            if (File.Exists(filePath))
+            {
+                HiScore = System.IO.File.ReadAllText(filePath);
+            }
+            else
+            {
+                HiScore = "0";
+            }
+            HiScoreView.Text = HiScore.ToString();
+
 
             //Reset Action
             Action Reseting = () =>
@@ -1851,10 +1871,11 @@ namespace BubbleWrap
                 //Vibrate
                 if (VibrateBool == true)
                 {
-#pragma warning disable CS0618 // Type or member is obsolete
+                    //#pragma warning disable CS0618 // Type or member is obsolete
                     int VibLength = rnd.Next(2, 200);
-                    Vibrate.Vibrate(VibLength);
-#pragma warning restore CS0618 // Type or member is obsolete
+                    //Vibrate.Vibrate(VibLength);
+                    Vibration.Vibrate(VibLength);
+                    //#pragma warning restore CS0618 // Type or member is obsolete
                 }
 
                 //Count
@@ -1862,7 +1883,7 @@ namespace BubbleWrap
 
                 //View
                 PoppedCountView.Text = PoppedCount.ToString();
-                PoppedPercent = ((double)PoppedCount / 260);
+                PoppedPercent = ((double)PoppedCount / Total);
                 PercentView.Text = PoppedPercent.ToString("0.0%");
 
                 //Chonometer Start Stop
@@ -1871,9 +1892,19 @@ namespace BubbleWrap
                     chronometer1.Base = SystemClock.ElapsedRealtime();
                     chronometer1.Start();
                 }
-                if (PoppedCount == 260)
+                if (PoppedCount == Total)
                 {
                     chronometer1.Stop();
+
+                    int NewScore = Convert.ToInt32(Math.Round(((SystemClock.ElapsedRealtime() - chronometer1.Base) / 1000.0 ) - 0.5 ));
+                    int OldScore = Convert.ToInt32(HiScoreView.Text);
+
+                    if(NewScore < OldScore || OldScore == 0)
+                    {
+                        HiScore = NewScore.ToString();
+                        System.IO.File.WriteAllText(filePath, HiScore);
+                        HiScoreView.Text = HiScore.ToString();
+                    }                    
                 }
             };
 
@@ -2139,8 +2170,6 @@ namespace BubbleWrap
             B258.Touch += delegate { if (B258B == false) { B258B = true; B258.Background = popped; B258.Enabled = false; POPSound(); } else { B258B = false; } };
             B259.Touch += delegate { if (B259B == false) { B259B = true; B259.Background = popped; B259.Enabled = false; POPSound(); } else { B259B = false; } };
             B260.Touch += delegate { if (B260B == false) { B260B = true; B260.Background = popped; B260.Enabled = false; POPSound(); } else { B260B = false; } };
-
-
         }
 
     }

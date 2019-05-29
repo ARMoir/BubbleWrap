@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -50,22 +52,38 @@
             android:textAppearance="?android:attr/textAppearanceLarge"
             android:layout_marginLeft="0.0dp"
             android:layout_marginRight="5.0dp" />
+        <TextView
+            android:text="Best:"
+            android:textAppearance="?android:attr/textAppearanceLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/textHiScore"
+            android:textColor="@android:color/background_dark"
+            android:layout_marginLeft="0.0dp"
+            android:layout_marginRight="5.0dp" />
+        <TextView
+            android:text="0"
+            android:textAppearance="?android:attr/textAppearanceLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/HiScoreView"
+            android:textColor="@android:color/background_dark"
+            android:layout_marginRight="5.0dp" />
     </Toolbar>
-	<Toolbar
-		android:layout_width="match_parent"
-		android:layout_height="50.0dp"
-		android:id="@+id/toolbarAds">
-		<com.google.android.gms.ads.AdView
-			xmlns:ads="http://schemas.android.com/apk/res-auto"
-			android:id="@+id/adView"
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
-			android:layout_gravity="center"
-			android:layout_marginBottom="0.0dp"
-			ads:adSize="BANNER"
-			ads:adUnitId="ca-app-pub-5231401610731728/9015210049" />
-	</Toolbar>
-	<Toolbar
+    <Toolbar
+        android:layout_width="match_parent"
+        android:layout_height="50.0dp"
+        android:id="@+id/toolbarAds">
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="0.0dp"
+            ads:adSize="BANNER"
+            ads:adUnitId="ca-app-pub-5231401610731728/9015210049" />
+    </Toolbar>
+    <Toolbar
         android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR1">
@@ -393,8 +411,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR5">
         <TextView
@@ -475,8 +493,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR6">
         <TextView
@@ -557,8 +575,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR7">
         <TextView
@@ -639,8 +657,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR8">
         <TextView
@@ -721,8 +739,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR9">
         <TextView
@@ -803,8 +821,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR10">
         <TextView
@@ -885,8 +903,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR11">
         <TextView
@@ -967,8 +985,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR12">
         <TextView
@@ -1049,8 +1067,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR13">
         <TextView
@@ -1131,8 +1149,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR14">
         <TextView
@@ -1213,8 +1231,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR15">
         <TextView
@@ -1295,8 +1313,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR16">
         <TextView
@@ -1377,8 +1395,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR17">
         <TextView
@@ -1459,8 +1477,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR18">
         <TextView
@@ -1541,8 +1559,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR19">
         <TextView
@@ -1623,8 +1641,8 @@
             android:background="@drawable/bubble"
             android:backgroundTint="#fffffff0" />
     </Toolbar>
-  <Toolbar
-      android:layout_width="match_parent"
+    <Toolbar
+        android:layout_width="match_parent"
         android:layout_height="100px"
         android:id="@+id/toolbarR20">
         <TextView
