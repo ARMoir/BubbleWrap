@@ -365,7 +365,7 @@ namespace BubbleWrap
                 Toast.MakeText(this, "Resetting", ToastLength.Short).Show();
             }
 
-            if (MenuItem == "Clear Score")
+            if (MenuItem == "Clear Best")
             {
 
                 ClearScore = true;

@@ -16,7 +16,7 @@
        android:theme="@android:style/Theme.Material"
        android:id="@+id/menu_clear"
        android:showAsAction="never"
-       android:title="Clear Score" />
+       android:title="Clear Best" />
   <item
        android:theme="@android:style/Theme.Material"
        android:id="@+id/menu_vibrate"
