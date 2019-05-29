@@ -5174,785 +5174,785 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0032
 			public const int ALT = 2131558450;
 			
-			// aapt resource value: 0x7f0d00a8
-			public const int B1 = 2131558568;
-			
-			// aapt resource value: 0x7f0d00b1
-			public const int B10 = 2131558577;
-			
-			// aapt resource value: 0x7f0d0112
-			public const int B100 = 2131558674;
-			
-			// aapt resource value: 0x7f0d0113
-			public const int B101 = 2131558675;
-			
-			// aapt resource value: 0x7f0d0114
-			public const int B102 = 2131558676;
-			
-			// aapt resource value: 0x7f0d0115
-			public const int B103 = 2131558677;
-			
-			// aapt resource value: 0x7f0d0116
-			public const int B104 = 2131558678;
-			
-			// aapt resource value: 0x7f0d0118
-			public const int B105 = 2131558680;
-			
-			// aapt resource value: 0x7f0d0119
-			public const int B106 = 2131558681;
-			
-			// aapt resource value: 0x7f0d011a
-			public const int B107 = 2131558682;
-			
-			// aapt resource value: 0x7f0d011b
-			public const int B108 = 2131558683;
-			
-			// aapt resource value: 0x7f0d011c
-			public const int B109 = 2131558684;
+			// aapt resource value: 0x7f0d00a9
+			public const int B1 = 2131558569;
 			
 			// aapt resource value: 0x7f0d00b2
-			public const int B11 = 2131558578;
+			public const int B10 = 2131558578;
+			
+			// aapt resource value: 0x7f0d0113
+			public const int B100 = 2131558675;
+			
+			// aapt resource value: 0x7f0d0114
+			public const int B101 = 2131558676;
+			
+			// aapt resource value: 0x7f0d0115
+			public const int B102 = 2131558677;
+			
+			// aapt resource value: 0x7f0d0116
+			public const int B103 = 2131558678;
+			
+			// aapt resource value: 0x7f0d0117
+			public const int B104 = 2131558679;
+			
+			// aapt resource value: 0x7f0d0119
+			public const int B105 = 2131558681;
+			
+			// aapt resource value: 0x7f0d011a
+			public const int B106 = 2131558682;
+			
+			// aapt resource value: 0x7f0d011b
+			public const int B107 = 2131558683;
+			
+			// aapt resource value: 0x7f0d011c
+			public const int B108 = 2131558684;
 			
 			// aapt resource value: 0x7f0d011d
-			public const int B110 = 2131558685;
-			
-			// aapt resource value: 0x7f0d011e
-			public const int B111 = 2131558686;
-			
-			// aapt resource value: 0x7f0d011f
-			public const int B112 = 2131558687;
-			
-			// aapt resource value: 0x7f0d0120
-			public const int B113 = 2131558688;
-			
-			// aapt resource value: 0x7f0d0121
-			public const int B114 = 2131558689;
-			
-			// aapt resource value: 0x7f0d0122
-			public const int B115 = 2131558690;
-			
-			// aapt resource value: 0x7f0d0123
-			public const int B116 = 2131558691;
-			
-			// aapt resource value: 0x7f0d0124
-			public const int B117 = 2131558692;
-			
-			// aapt resource value: 0x7f0d0126
-			public const int B118 = 2131558694;
-			
-			// aapt resource value: 0x7f0d0127
-			public const int B119 = 2131558695;
+			public const int B109 = 2131558685;
 			
 			// aapt resource value: 0x7f0d00b3
-			public const int B12 = 2131558579;
+			public const int B11 = 2131558579;
+			
+			// aapt resource value: 0x7f0d011e
+			public const int B110 = 2131558686;
+			
+			// aapt resource value: 0x7f0d011f
+			public const int B111 = 2131558687;
+			
+			// aapt resource value: 0x7f0d0120
+			public const int B112 = 2131558688;
+			
+			// aapt resource value: 0x7f0d0121
+			public const int B113 = 2131558689;
+			
+			// aapt resource value: 0x7f0d0122
+			public const int B114 = 2131558690;
+			
+			// aapt resource value: 0x7f0d0123
+			public const int B115 = 2131558691;
+			
+			// aapt resource value: 0x7f0d0124
+			public const int B116 = 2131558692;
+			
+			// aapt resource value: 0x7f0d0125
+			public const int B117 = 2131558693;
+			
+			// aapt resource value: 0x7f0d0127
+			public const int B118 = 2131558695;
 			
 			// aapt resource value: 0x7f0d0128
-			public const int B120 = 2131558696;
-			
-			// aapt resource value: 0x7f0d0129
-			public const int B121 = 2131558697;
-			
-			// aapt resource value: 0x7f0d012a
-			public const int B122 = 2131558698;
-			
-			// aapt resource value: 0x7f0d012b
-			public const int B123 = 2131558699;
-			
-			// aapt resource value: 0x7f0d012c
-			public const int B124 = 2131558700;
-			
-			// aapt resource value: 0x7f0d012d
-			public const int B125 = 2131558701;
-			
-			// aapt resource value: 0x7f0d012e
-			public const int B126 = 2131558702;
-			
-			// aapt resource value: 0x7f0d012f
-			public const int B127 = 2131558703;
-			
-			// aapt resource value: 0x7f0d0130
-			public const int B128 = 2131558704;
-			
-			// aapt resource value: 0x7f0d0131
-			public const int B129 = 2131558705;
+			public const int B119 = 2131558696;
 			
 			// aapt resource value: 0x7f0d00b4
-			public const int B13 = 2131558580;
+			public const int B12 = 2131558580;
+			
+			// aapt resource value: 0x7f0d0129
+			public const int B120 = 2131558697;
+			
+			// aapt resource value: 0x7f0d012a
+			public const int B121 = 2131558698;
+			
+			// aapt resource value: 0x7f0d012b
+			public const int B122 = 2131558699;
+			
+			// aapt resource value: 0x7f0d012c
+			public const int B123 = 2131558700;
+			
+			// aapt resource value: 0x7f0d012d
+			public const int B124 = 2131558701;
+			
+			// aapt resource value: 0x7f0d012e
+			public const int B125 = 2131558702;
+			
+			// aapt resource value: 0x7f0d012f
+			public const int B126 = 2131558703;
+			
+			// aapt resource value: 0x7f0d0130
+			public const int B127 = 2131558704;
+			
+			// aapt resource value: 0x7f0d0131
+			public const int B128 = 2131558705;
 			
 			// aapt resource value: 0x7f0d0132
-			public const int B130 = 2131558706;
+			public const int B129 = 2131558706;
 			
-			// aapt resource value: 0x7f0d0134
-			public const int B131 = 2131558708;
+			// aapt resource value: 0x7f0d00b5
+			public const int B13 = 2131558581;
+			
+			// aapt resource value: 0x7f0d0133
+			public const int B130 = 2131558707;
 			
 			// aapt resource value: 0x7f0d0135
-			public const int B132 = 2131558709;
+			public const int B131 = 2131558709;
 			
 			// aapt resource value: 0x7f0d0136
-			public const int B133 = 2131558710;
+			public const int B132 = 2131558710;
 			
 			// aapt resource value: 0x7f0d0137
-			public const int B134 = 2131558711;
+			public const int B133 = 2131558711;
 			
 			// aapt resource value: 0x7f0d0138
-			public const int B135 = 2131558712;
+			public const int B134 = 2131558712;
 			
 			// aapt resource value: 0x7f0d0139
-			public const int B136 = 2131558713;
+			public const int B135 = 2131558713;
 			
 			// aapt resource value: 0x7f0d013a
-			public const int B137 = 2131558714;
+			public const int B136 = 2131558714;
 			
 			// aapt resource value: 0x7f0d013b
-			public const int B138 = 2131558715;
+			public const int B137 = 2131558715;
 			
 			// aapt resource value: 0x7f0d013c
-			public const int B139 = 2131558716;
-			
-			// aapt resource value: 0x7f0d00b6
-			public const int B14 = 2131558582;
+			public const int B138 = 2131558716;
 			
 			// aapt resource value: 0x7f0d013d
-			public const int B140 = 2131558717;
-			
-			// aapt resource value: 0x7f0d013e
-			public const int B141 = 2131558718;
-			
-			// aapt resource value: 0x7f0d013f
-			public const int B142 = 2131558719;
-			
-			// aapt resource value: 0x7f0d0140
-			public const int B143 = 2131558720;
-			
-			// aapt resource value: 0x7f0d0142
-			public const int B144 = 2131558722;
-			
-			// aapt resource value: 0x7f0d0143
-			public const int B145 = 2131558723;
-			
-			// aapt resource value: 0x7f0d0144
-			public const int B146 = 2131558724;
-			
-			// aapt resource value: 0x7f0d0145
-			public const int B147 = 2131558725;
-			
-			// aapt resource value: 0x7f0d0146
-			public const int B148 = 2131558726;
-			
-			// aapt resource value: 0x7f0d0147
-			public const int B149 = 2131558727;
+			public const int B139 = 2131558717;
 			
 			// aapt resource value: 0x7f0d00b7
-			public const int B15 = 2131558583;
+			public const int B14 = 2131558583;
+			
+			// aapt resource value: 0x7f0d013e
+			public const int B140 = 2131558718;
+			
+			// aapt resource value: 0x7f0d013f
+			public const int B141 = 2131558719;
+			
+			// aapt resource value: 0x7f0d0140
+			public const int B142 = 2131558720;
+			
+			// aapt resource value: 0x7f0d0141
+			public const int B143 = 2131558721;
+			
+			// aapt resource value: 0x7f0d0143
+			public const int B144 = 2131558723;
+			
+			// aapt resource value: 0x7f0d0144
+			public const int B145 = 2131558724;
+			
+			// aapt resource value: 0x7f0d0145
+			public const int B146 = 2131558725;
+			
+			// aapt resource value: 0x7f0d0146
+			public const int B147 = 2131558726;
+			
+			// aapt resource value: 0x7f0d0147
+			public const int B148 = 2131558727;
 			
 			// aapt resource value: 0x7f0d0148
-			public const int B150 = 2131558728;
-			
-			// aapt resource value: 0x7f0d0149
-			public const int B151 = 2131558729;
-			
-			// aapt resource value: 0x7f0d014a
-			public const int B152 = 2131558730;
-			
-			// aapt resource value: 0x7f0d014b
-			public const int B153 = 2131558731;
-			
-			// aapt resource value: 0x7f0d014c
-			public const int B154 = 2131558732;
-			
-			// aapt resource value: 0x7f0d014d
-			public const int B155 = 2131558733;
-			
-			// aapt resource value: 0x7f0d014e
-			public const int B156 = 2131558734;
-			
-			// aapt resource value: 0x7f0d0150
-			public const int B157 = 2131558736;
-			
-			// aapt resource value: 0x7f0d0151
-			public const int B158 = 2131558737;
-			
-			// aapt resource value: 0x7f0d0152
-			public const int B159 = 2131558738;
+			public const int B149 = 2131558728;
 			
 			// aapt resource value: 0x7f0d00b8
-			public const int B16 = 2131558584;
+			public const int B15 = 2131558584;
+			
+			// aapt resource value: 0x7f0d0149
+			public const int B150 = 2131558729;
+			
+			// aapt resource value: 0x7f0d014a
+			public const int B151 = 2131558730;
+			
+			// aapt resource value: 0x7f0d014b
+			public const int B152 = 2131558731;
+			
+			// aapt resource value: 0x7f0d014c
+			public const int B153 = 2131558732;
+			
+			// aapt resource value: 0x7f0d014d
+			public const int B154 = 2131558733;
+			
+			// aapt resource value: 0x7f0d014e
+			public const int B155 = 2131558734;
+			
+			// aapt resource value: 0x7f0d014f
+			public const int B156 = 2131558735;
+			
+			// aapt resource value: 0x7f0d0151
+			public const int B157 = 2131558737;
+			
+			// aapt resource value: 0x7f0d0152
+			public const int B158 = 2131558738;
 			
 			// aapt resource value: 0x7f0d0153
-			public const int B160 = 2131558739;
-			
-			// aapt resource value: 0x7f0d0154
-			public const int B161 = 2131558740;
-			
-			// aapt resource value: 0x7f0d0155
-			public const int B162 = 2131558741;
-			
-			// aapt resource value: 0x7f0d0156
-			public const int B163 = 2131558742;
-			
-			// aapt resource value: 0x7f0d0157
-			public const int B164 = 2131558743;
-			
-			// aapt resource value: 0x7f0d0158
-			public const int B165 = 2131558744;
-			
-			// aapt resource value: 0x7f0d0159
-			public const int B166 = 2131558745;
-			
-			// aapt resource value: 0x7f0d015a
-			public const int B167 = 2131558746;
-			
-			// aapt resource value: 0x7f0d015b
-			public const int B168 = 2131558747;
-			
-			// aapt resource value: 0x7f0d015c
-			public const int B169 = 2131558748;
+			public const int B159 = 2131558739;
 			
 			// aapt resource value: 0x7f0d00b9
-			public const int B17 = 2131558585;
+			public const int B16 = 2131558585;
 			
-			// aapt resource value: 0x7f0d015e
-			public const int B170 = 2131558750;
+			// aapt resource value: 0x7f0d0154
+			public const int B160 = 2131558740;
 			
-			// aapt resource value: 0x7f0d015f
-			public const int B171 = 2131558751;
+			// aapt resource value: 0x7f0d0155
+			public const int B161 = 2131558741;
 			
-			// aapt resource value: 0x7f0d0160
-			public const int B172 = 2131558752;
+			// aapt resource value: 0x7f0d0156
+			public const int B162 = 2131558742;
 			
-			// aapt resource value: 0x7f0d0161
-			public const int B173 = 2131558753;
+			// aapt resource value: 0x7f0d0157
+			public const int B163 = 2131558743;
 			
-			// aapt resource value: 0x7f0d0162
-			public const int B174 = 2131558754;
+			// aapt resource value: 0x7f0d0158
+			public const int B164 = 2131558744;
 			
-			// aapt resource value: 0x7f0d0163
-			public const int B175 = 2131558755;
+			// aapt resource value: 0x7f0d0159
+			public const int B165 = 2131558745;
 			
-			// aapt resource value: 0x7f0d0164
-			public const int B176 = 2131558756;
+			// aapt resource value: 0x7f0d015a
+			public const int B166 = 2131558746;
 			
-			// aapt resource value: 0x7f0d0165
-			public const int B177 = 2131558757;
+			// aapt resource value: 0x7f0d015b
+			public const int B167 = 2131558747;
 			
-			// aapt resource value: 0x7f0d0166
-			public const int B178 = 2131558758;
+			// aapt resource value: 0x7f0d015c
+			public const int B168 = 2131558748;
 			
-			// aapt resource value: 0x7f0d0167
-			public const int B179 = 2131558759;
+			// aapt resource value: 0x7f0d015d
+			public const int B169 = 2131558749;
 			
 			// aapt resource value: 0x7f0d00ba
-			public const int B18 = 2131558586;
+			public const int B17 = 2131558586;
+			
+			// aapt resource value: 0x7f0d015f
+			public const int B170 = 2131558751;
+			
+			// aapt resource value: 0x7f0d0160
+			public const int B171 = 2131558752;
+			
+			// aapt resource value: 0x7f0d0161
+			public const int B172 = 2131558753;
+			
+			// aapt resource value: 0x7f0d0162
+			public const int B173 = 2131558754;
+			
+			// aapt resource value: 0x7f0d0163
+			public const int B174 = 2131558755;
+			
+			// aapt resource value: 0x7f0d0164
+			public const int B175 = 2131558756;
+			
+			// aapt resource value: 0x7f0d0165
+			public const int B176 = 2131558757;
+			
+			// aapt resource value: 0x7f0d0166
+			public const int B177 = 2131558758;
+			
+			// aapt resource value: 0x7f0d0167
+			public const int B178 = 2131558759;
 			
 			// aapt resource value: 0x7f0d0168
-			public const int B180 = 2131558760;
-			
-			// aapt resource value: 0x7f0d0169
-			public const int B181 = 2131558761;
-			
-			// aapt resource value: 0x7f0d016a
-			public const int B182 = 2131558762;
-			
-			// aapt resource value: 0x7f0d016c
-			public const int B183 = 2131558764;
-			
-			// aapt resource value: 0x7f0d016d
-			public const int B184 = 2131558765;
-			
-			// aapt resource value: 0x7f0d016e
-			public const int B185 = 2131558766;
-			
-			// aapt resource value: 0x7f0d016f
-			public const int B186 = 2131558767;
-			
-			// aapt resource value: 0x7f0d0170
-			public const int B187 = 2131558768;
-			
-			// aapt resource value: 0x7f0d0171
-			public const int B188 = 2131558769;
-			
-			// aapt resource value: 0x7f0d0172
-			public const int B189 = 2131558770;
+			public const int B179 = 2131558760;
 			
 			// aapt resource value: 0x7f0d00bb
-			public const int B19 = 2131558587;
+			public const int B18 = 2131558587;
+			
+			// aapt resource value: 0x7f0d0169
+			public const int B180 = 2131558761;
+			
+			// aapt resource value: 0x7f0d016a
+			public const int B181 = 2131558762;
+			
+			// aapt resource value: 0x7f0d016b
+			public const int B182 = 2131558763;
+			
+			// aapt resource value: 0x7f0d016d
+			public const int B183 = 2131558765;
+			
+			// aapt resource value: 0x7f0d016e
+			public const int B184 = 2131558766;
+			
+			// aapt resource value: 0x7f0d016f
+			public const int B185 = 2131558767;
+			
+			// aapt resource value: 0x7f0d0170
+			public const int B186 = 2131558768;
+			
+			// aapt resource value: 0x7f0d0171
+			public const int B187 = 2131558769;
+			
+			// aapt resource value: 0x7f0d0172
+			public const int B188 = 2131558770;
 			
 			// aapt resource value: 0x7f0d0173
-			public const int B190 = 2131558771;
-			
-			// aapt resource value: 0x7f0d0174
-			public const int B191 = 2131558772;
-			
-			// aapt resource value: 0x7f0d0175
-			public const int B192 = 2131558773;
-			
-			// aapt resource value: 0x7f0d0176
-			public const int B193 = 2131558774;
-			
-			// aapt resource value: 0x7f0d0177
-			public const int B194 = 2131558775;
-			
-			// aapt resource value: 0x7f0d0178
-			public const int B195 = 2131558776;
-			
-			// aapt resource value: 0x7f0d017a
-			public const int B196 = 2131558778;
-			
-			// aapt resource value: 0x7f0d017b
-			public const int B197 = 2131558779;
-			
-			// aapt resource value: 0x7f0d017c
-			public const int B198 = 2131558780;
-			
-			// aapt resource value: 0x7f0d017d
-			public const int B199 = 2131558781;
-			
-			// aapt resource value: 0x7f0d00a9
-			public const int B2 = 2131558569;
+			public const int B189 = 2131558771;
 			
 			// aapt resource value: 0x7f0d00bc
-			public const int B20 = 2131558588;
+			public const int B19 = 2131558588;
+			
+			// aapt resource value: 0x7f0d0174
+			public const int B190 = 2131558772;
+			
+			// aapt resource value: 0x7f0d0175
+			public const int B191 = 2131558773;
+			
+			// aapt resource value: 0x7f0d0176
+			public const int B192 = 2131558774;
+			
+			// aapt resource value: 0x7f0d0177
+			public const int B193 = 2131558775;
+			
+			// aapt resource value: 0x7f0d0178
+			public const int B194 = 2131558776;
+			
+			// aapt resource value: 0x7f0d0179
+			public const int B195 = 2131558777;
+			
+			// aapt resource value: 0x7f0d017b
+			public const int B196 = 2131558779;
+			
+			// aapt resource value: 0x7f0d017c
+			public const int B197 = 2131558780;
+			
+			// aapt resource value: 0x7f0d017d
+			public const int B198 = 2131558781;
 			
 			// aapt resource value: 0x7f0d017e
-			public const int B200 = 2131558782;
-			
-			// aapt resource value: 0x7f0d017f
-			public const int B201 = 2131558783;
-			
-			// aapt resource value: 0x7f0d0180
-			public const int B202 = 2131558784;
-			
-			// aapt resource value: 0x7f0d0181
-			public const int B203 = 2131558785;
-			
-			// aapt resource value: 0x7f0d0182
-			public const int B204 = 2131558786;
-			
-			// aapt resource value: 0x7f0d0183
-			public const int B205 = 2131558787;
-			
-			// aapt resource value: 0x7f0d0184
-			public const int B206 = 2131558788;
-			
-			// aapt resource value: 0x7f0d0185
-			public const int B207 = 2131558789;
-			
-			// aapt resource value: 0x7f0d0186
-			public const int B208 = 2131558790;
-			
-			// aapt resource value: 0x7f0d0188
-			public const int B209 = 2131558792;
-			
-			// aapt resource value: 0x7f0d00bd
-			public const int B21 = 2131558589;
-			
-			// aapt resource value: 0x7f0d0189
-			public const int B210 = 2131558793;
-			
-			// aapt resource value: 0x7f0d018a
-			public const int B211 = 2131558794;
-			
-			// aapt resource value: 0x7f0d018b
-			public const int B212 = 2131558795;
-			
-			// aapt resource value: 0x7f0d018c
-			public const int B213 = 2131558796;
-			
-			// aapt resource value: 0x7f0d018d
-			public const int B214 = 2131558797;
-			
-			// aapt resource value: 0x7f0d018e
-			public const int B215 = 2131558798;
-			
-			// aapt resource value: 0x7f0d018f
-			public const int B216 = 2131558799;
-			
-			// aapt resource value: 0x7f0d0190
-			public const int B217 = 2131558800;
-			
-			// aapt resource value: 0x7f0d0191
-			public const int B218 = 2131558801;
-			
-			// aapt resource value: 0x7f0d0192
-			public const int B219 = 2131558802;
-			
-			// aapt resource value: 0x7f0d00be
-			public const int B22 = 2131558590;
-			
-			// aapt resource value: 0x7f0d0193
-			public const int B220 = 2131558803;
-			
-			// aapt resource value: 0x7f0d0194
-			public const int B221 = 2131558804;
-			
-			// aapt resource value: 0x7f0d0196
-			public const int B222 = 2131558806;
-			
-			// aapt resource value: 0x7f0d0197
-			public const int B223 = 2131558807;
-			
-			// aapt resource value: 0x7f0d0198
-			public const int B224 = 2131558808;
-			
-			// aapt resource value: 0x7f0d0199
-			public const int B225 = 2131558809;
-			
-			// aapt resource value: 0x7f0d019a
-			public const int B226 = 2131558810;
-			
-			// aapt resource value: 0x7f0d019b
-			public const int B227 = 2131558811;
-			
-			// aapt resource value: 0x7f0d019c
-			public const int B228 = 2131558812;
-			
-			// aapt resource value: 0x7f0d019d
-			public const int B229 = 2131558813;
-			
-			// aapt resource value: 0x7f0d00bf
-			public const int B23 = 2131558591;
-			
-			// aapt resource value: 0x7f0d019e
-			public const int B230 = 2131558814;
-			
-			// aapt resource value: 0x7f0d019f
-			public const int B231 = 2131558815;
-			
-			// aapt resource value: 0x7f0d01a0
-			public const int B232 = 2131558816;
-			
-			// aapt resource value: 0x7f0d01a1
-			public const int B233 = 2131558817;
-			
-			// aapt resource value: 0x7f0d01a2
-			public const int B234 = 2131558818;
-			
-			// aapt resource value: 0x7f0d01a4
-			public const int B235 = 2131558820;
-			
-			// aapt resource value: 0x7f0d01a5
-			public const int B236 = 2131558821;
-			
-			// aapt resource value: 0x7f0d01a6
-			public const int B237 = 2131558822;
-			
-			// aapt resource value: 0x7f0d01a7
-			public const int B238 = 2131558823;
-			
-			// aapt resource value: 0x7f0d01a8
-			public const int B239 = 2131558824;
-			
-			// aapt resource value: 0x7f0d00c0
-			public const int B24 = 2131558592;
-			
-			// aapt resource value: 0x7f0d01a9
-			public const int B240 = 2131558825;
-			
-			// aapt resource value: 0x7f0d01aa
-			public const int B241 = 2131558826;
-			
-			// aapt resource value: 0x7f0d01ab
-			public const int B242 = 2131558827;
-			
-			// aapt resource value: 0x7f0d01ac
-			public const int B243 = 2131558828;
-			
-			// aapt resource value: 0x7f0d01ad
-			public const int B244 = 2131558829;
-			
-			// aapt resource value: 0x7f0d01ae
-			public const int B245 = 2131558830;
-			
-			// aapt resource value: 0x7f0d01af
-			public const int B246 = 2131558831;
-			
-			// aapt resource value: 0x7f0d01b0
-			public const int B247 = 2131558832;
-			
-			// aapt resource value: 0x7f0d01b2
-			public const int B248 = 2131558834;
-			
-			// aapt resource value: 0x7f0d01b3
-			public const int B249 = 2131558835;
-			
-			// aapt resource value: 0x7f0d00c1
-			public const int B25 = 2131558593;
-			
-			// aapt resource value: 0x7f0d01b4
-			public const int B250 = 2131558836;
-			
-			// aapt resource value: 0x7f0d01b5
-			public const int B251 = 2131558837;
-			
-			// aapt resource value: 0x7f0d01b6
-			public const int B252 = 2131558838;
-			
-			// aapt resource value: 0x7f0d01b7
-			public const int B253 = 2131558839;
-			
-			// aapt resource value: 0x7f0d01b8
-			public const int B254 = 2131558840;
-			
-			// aapt resource value: 0x7f0d01b9
-			public const int B255 = 2131558841;
-			
-			// aapt resource value: 0x7f0d01ba
-			public const int B256 = 2131558842;
-			
-			// aapt resource value: 0x7f0d01bb
-			public const int B257 = 2131558843;
-			
-			// aapt resource value: 0x7f0d01bc
-			public const int B258 = 2131558844;
-			
-			// aapt resource value: 0x7f0d01bd
-			public const int B259 = 2131558845;
-			
-			// aapt resource value: 0x7f0d00c2
-			public const int B26 = 2131558594;
-			
-			// aapt resource value: 0x7f0d01be
-			public const int B260 = 2131558846;
-			
-			// aapt resource value: 0x7f0d00c4
-			public const int B27 = 2131558596;
-			
-			// aapt resource value: 0x7f0d00c5
-			public const int B28 = 2131558597;
-			
-			// aapt resource value: 0x7f0d00c6
-			public const int B29 = 2131558598;
+			public const int B199 = 2131558782;
 			
 			// aapt resource value: 0x7f0d00aa
-			public const int B3 = 2131558570;
+			public const int B2 = 2131558570;
+			
+			// aapt resource value: 0x7f0d00bd
+			public const int B20 = 2131558589;
+			
+			// aapt resource value: 0x7f0d017f
+			public const int B200 = 2131558783;
+			
+			// aapt resource value: 0x7f0d0180
+			public const int B201 = 2131558784;
+			
+			// aapt resource value: 0x7f0d0181
+			public const int B202 = 2131558785;
+			
+			// aapt resource value: 0x7f0d0182
+			public const int B203 = 2131558786;
+			
+			// aapt resource value: 0x7f0d0183
+			public const int B204 = 2131558787;
+			
+			// aapt resource value: 0x7f0d0184
+			public const int B205 = 2131558788;
+			
+			// aapt resource value: 0x7f0d0185
+			public const int B206 = 2131558789;
+			
+			// aapt resource value: 0x7f0d0186
+			public const int B207 = 2131558790;
+			
+			// aapt resource value: 0x7f0d0187
+			public const int B208 = 2131558791;
+			
+			// aapt resource value: 0x7f0d0189
+			public const int B209 = 2131558793;
+			
+			// aapt resource value: 0x7f0d00be
+			public const int B21 = 2131558590;
+			
+			// aapt resource value: 0x7f0d018a
+			public const int B210 = 2131558794;
+			
+			// aapt resource value: 0x7f0d018b
+			public const int B211 = 2131558795;
+			
+			// aapt resource value: 0x7f0d018c
+			public const int B212 = 2131558796;
+			
+			// aapt resource value: 0x7f0d018d
+			public const int B213 = 2131558797;
+			
+			// aapt resource value: 0x7f0d018e
+			public const int B214 = 2131558798;
+			
+			// aapt resource value: 0x7f0d018f
+			public const int B215 = 2131558799;
+			
+			// aapt resource value: 0x7f0d0190
+			public const int B216 = 2131558800;
+			
+			// aapt resource value: 0x7f0d0191
+			public const int B217 = 2131558801;
+			
+			// aapt resource value: 0x7f0d0192
+			public const int B218 = 2131558802;
+			
+			// aapt resource value: 0x7f0d0193
+			public const int B219 = 2131558803;
+			
+			// aapt resource value: 0x7f0d00bf
+			public const int B22 = 2131558591;
+			
+			// aapt resource value: 0x7f0d0194
+			public const int B220 = 2131558804;
+			
+			// aapt resource value: 0x7f0d0195
+			public const int B221 = 2131558805;
+			
+			// aapt resource value: 0x7f0d0197
+			public const int B222 = 2131558807;
+			
+			// aapt resource value: 0x7f0d0198
+			public const int B223 = 2131558808;
+			
+			// aapt resource value: 0x7f0d0199
+			public const int B224 = 2131558809;
+			
+			// aapt resource value: 0x7f0d019a
+			public const int B225 = 2131558810;
+			
+			// aapt resource value: 0x7f0d019b
+			public const int B226 = 2131558811;
+			
+			// aapt resource value: 0x7f0d019c
+			public const int B227 = 2131558812;
+			
+			// aapt resource value: 0x7f0d019d
+			public const int B228 = 2131558813;
+			
+			// aapt resource value: 0x7f0d019e
+			public const int B229 = 2131558814;
+			
+			// aapt resource value: 0x7f0d00c0
+			public const int B23 = 2131558592;
+			
+			// aapt resource value: 0x7f0d019f
+			public const int B230 = 2131558815;
+			
+			// aapt resource value: 0x7f0d01a0
+			public const int B231 = 2131558816;
+			
+			// aapt resource value: 0x7f0d01a1
+			public const int B232 = 2131558817;
+			
+			// aapt resource value: 0x7f0d01a2
+			public const int B233 = 2131558818;
+			
+			// aapt resource value: 0x7f0d01a3
+			public const int B234 = 2131558819;
+			
+			// aapt resource value: 0x7f0d01a5
+			public const int B235 = 2131558821;
+			
+			// aapt resource value: 0x7f0d01a6
+			public const int B236 = 2131558822;
+			
+			// aapt resource value: 0x7f0d01a7
+			public const int B237 = 2131558823;
+			
+			// aapt resource value: 0x7f0d01a8
+			public const int B238 = 2131558824;
+			
+			// aapt resource value: 0x7f0d01a9
+			public const int B239 = 2131558825;
+			
+			// aapt resource value: 0x7f0d00c1
+			public const int B24 = 2131558593;
+			
+			// aapt resource value: 0x7f0d01aa
+			public const int B240 = 2131558826;
+			
+			// aapt resource value: 0x7f0d01ab
+			public const int B241 = 2131558827;
+			
+			// aapt resource value: 0x7f0d01ac
+			public const int B242 = 2131558828;
+			
+			// aapt resource value: 0x7f0d01ad
+			public const int B243 = 2131558829;
+			
+			// aapt resource value: 0x7f0d01ae
+			public const int B244 = 2131558830;
+			
+			// aapt resource value: 0x7f0d01af
+			public const int B245 = 2131558831;
+			
+			// aapt resource value: 0x7f0d01b0
+			public const int B246 = 2131558832;
+			
+			// aapt resource value: 0x7f0d01b1
+			public const int B247 = 2131558833;
+			
+			// aapt resource value: 0x7f0d01b3
+			public const int B248 = 2131558835;
+			
+			// aapt resource value: 0x7f0d01b4
+			public const int B249 = 2131558836;
+			
+			// aapt resource value: 0x7f0d00c2
+			public const int B25 = 2131558594;
+			
+			// aapt resource value: 0x7f0d01b5
+			public const int B250 = 2131558837;
+			
+			// aapt resource value: 0x7f0d01b6
+			public const int B251 = 2131558838;
+			
+			// aapt resource value: 0x7f0d01b7
+			public const int B252 = 2131558839;
+			
+			// aapt resource value: 0x7f0d01b8
+			public const int B253 = 2131558840;
+			
+			// aapt resource value: 0x7f0d01b9
+			public const int B254 = 2131558841;
+			
+			// aapt resource value: 0x7f0d01ba
+			public const int B255 = 2131558842;
+			
+			// aapt resource value: 0x7f0d01bb
+			public const int B256 = 2131558843;
+			
+			// aapt resource value: 0x7f0d01bc
+			public const int B257 = 2131558844;
+			
+			// aapt resource value: 0x7f0d01bd
+			public const int B258 = 2131558845;
+			
+			// aapt resource value: 0x7f0d01be
+			public const int B259 = 2131558846;
+			
+			// aapt resource value: 0x7f0d00c3
+			public const int B26 = 2131558595;
+			
+			// aapt resource value: 0x7f0d01bf
+			public const int B260 = 2131558847;
+			
+			// aapt resource value: 0x7f0d00c5
+			public const int B27 = 2131558597;
+			
+			// aapt resource value: 0x7f0d00c6
+			public const int B28 = 2131558598;
 			
 			// aapt resource value: 0x7f0d00c7
-			public const int B30 = 2131558599;
-			
-			// aapt resource value: 0x7f0d00c8
-			public const int B31 = 2131558600;
-			
-			// aapt resource value: 0x7f0d00c9
-			public const int B32 = 2131558601;
-			
-			// aapt resource value: 0x7f0d00ca
-			public const int B33 = 2131558602;
-			
-			// aapt resource value: 0x7f0d00cb
-			public const int B34 = 2131558603;
-			
-			// aapt resource value: 0x7f0d00cc
-			public const int B35 = 2131558604;
-			
-			// aapt resource value: 0x7f0d00cd
-			public const int B36 = 2131558605;
-			
-			// aapt resource value: 0x7f0d00ce
-			public const int B37 = 2131558606;
-			
-			// aapt resource value: 0x7f0d00cf
-			public const int B38 = 2131558607;
-			
-			// aapt resource value: 0x7f0d00d0
-			public const int B39 = 2131558608;
+			public const int B29 = 2131558599;
 			
 			// aapt resource value: 0x7f0d00ab
-			public const int B4 = 2131558571;
+			public const int B3 = 2131558571;
 			
-			// aapt resource value: 0x7f0d00d2
-			public const int B40 = 2131558610;
+			// aapt resource value: 0x7f0d00c8
+			public const int B30 = 2131558600;
 			
-			// aapt resource value: 0x7f0d00d3
-			public const int B41 = 2131558611;
+			// aapt resource value: 0x7f0d00c9
+			public const int B31 = 2131558601;
 			
-			// aapt resource value: 0x7f0d00d4
-			public const int B42 = 2131558612;
+			// aapt resource value: 0x7f0d00ca
+			public const int B32 = 2131558602;
 			
-			// aapt resource value: 0x7f0d00d5
-			public const int B43 = 2131558613;
+			// aapt resource value: 0x7f0d00cb
+			public const int B33 = 2131558603;
 			
-			// aapt resource value: 0x7f0d00d6
-			public const int B44 = 2131558614;
+			// aapt resource value: 0x7f0d00cc
+			public const int B34 = 2131558604;
 			
-			// aapt resource value: 0x7f0d00d7
-			public const int B45 = 2131558615;
+			// aapt resource value: 0x7f0d00cd
+			public const int B35 = 2131558605;
 			
-			// aapt resource value: 0x7f0d00d8
-			public const int B46 = 2131558616;
+			// aapt resource value: 0x7f0d00ce
+			public const int B36 = 2131558606;
 			
-			// aapt resource value: 0x7f0d00d9
-			public const int B47 = 2131558617;
+			// aapt resource value: 0x7f0d00cf
+			public const int B37 = 2131558607;
 			
-			// aapt resource value: 0x7f0d00da
-			public const int B48 = 2131558618;
+			// aapt resource value: 0x7f0d00d0
+			public const int B38 = 2131558608;
 			
-			// aapt resource value: 0x7f0d00db
-			public const int B49 = 2131558619;
+			// aapt resource value: 0x7f0d00d1
+			public const int B39 = 2131558609;
 			
 			// aapt resource value: 0x7f0d00ac
-			public const int B5 = 2131558572;
+			public const int B4 = 2131558572;
+			
+			// aapt resource value: 0x7f0d00d3
+			public const int B40 = 2131558611;
+			
+			// aapt resource value: 0x7f0d00d4
+			public const int B41 = 2131558612;
+			
+			// aapt resource value: 0x7f0d00d5
+			public const int B42 = 2131558613;
+			
+			// aapt resource value: 0x7f0d00d6
+			public const int B43 = 2131558614;
+			
+			// aapt resource value: 0x7f0d00d7
+			public const int B44 = 2131558615;
+			
+			// aapt resource value: 0x7f0d00d8
+			public const int B45 = 2131558616;
+			
+			// aapt resource value: 0x7f0d00d9
+			public const int B46 = 2131558617;
+			
+			// aapt resource value: 0x7f0d00da
+			public const int B47 = 2131558618;
+			
+			// aapt resource value: 0x7f0d00db
+			public const int B48 = 2131558619;
 			
 			// aapt resource value: 0x7f0d00dc
-			public const int B50 = 2131558620;
-			
-			// aapt resource value: 0x7f0d00dd
-			public const int B51 = 2131558621;
-			
-			// aapt resource value: 0x7f0d00de
-			public const int B52 = 2131558622;
-			
-			// aapt resource value: 0x7f0d00e0
-			public const int B53 = 2131558624;
-			
-			// aapt resource value: 0x7f0d00e1
-			public const int B54 = 2131558625;
-			
-			// aapt resource value: 0x7f0d00e2
-			public const int B55 = 2131558626;
-			
-			// aapt resource value: 0x7f0d00e3
-			public const int B56 = 2131558627;
-			
-			// aapt resource value: 0x7f0d00e4
-			public const int B57 = 2131558628;
-			
-			// aapt resource value: 0x7f0d00e5
-			public const int B58 = 2131558629;
-			
-			// aapt resource value: 0x7f0d00e6
-			public const int B59 = 2131558630;
+			public const int B49 = 2131558620;
 			
 			// aapt resource value: 0x7f0d00ad
-			public const int B6 = 2131558573;
+			public const int B5 = 2131558573;
+			
+			// aapt resource value: 0x7f0d00dd
+			public const int B50 = 2131558621;
+			
+			// aapt resource value: 0x7f0d00de
+			public const int B51 = 2131558622;
+			
+			// aapt resource value: 0x7f0d00df
+			public const int B52 = 2131558623;
+			
+			// aapt resource value: 0x7f0d00e1
+			public const int B53 = 2131558625;
+			
+			// aapt resource value: 0x7f0d00e2
+			public const int B54 = 2131558626;
+			
+			// aapt resource value: 0x7f0d00e3
+			public const int B55 = 2131558627;
+			
+			// aapt resource value: 0x7f0d00e4
+			public const int B56 = 2131558628;
+			
+			// aapt resource value: 0x7f0d00e5
+			public const int B57 = 2131558629;
+			
+			// aapt resource value: 0x7f0d00e6
+			public const int B58 = 2131558630;
 			
 			// aapt resource value: 0x7f0d00e7
-			public const int B60 = 2131558631;
-			
-			// aapt resource value: 0x7f0d00e8
-			public const int B61 = 2131558632;
-			
-			// aapt resource value: 0x7f0d00e9
-			public const int B62 = 2131558633;
-			
-			// aapt resource value: 0x7f0d00ea
-			public const int B63 = 2131558634;
-			
-			// aapt resource value: 0x7f0d00eb
-			public const int B64 = 2131558635;
-			
-			// aapt resource value: 0x7f0d00ec
-			public const int B65 = 2131558636;
-			
-			// aapt resource value: 0x7f0d00ee
-			public const int B66 = 2131558638;
-			
-			// aapt resource value: 0x7f0d00ef
-			public const int B67 = 2131558639;
-			
-			// aapt resource value: 0x7f0d00f0
-			public const int B68 = 2131558640;
-			
-			// aapt resource value: 0x7f0d00f1
-			public const int B69 = 2131558641;
+			public const int B59 = 2131558631;
 			
 			// aapt resource value: 0x7f0d00ae
-			public const int B7 = 2131558574;
+			public const int B6 = 2131558574;
+			
+			// aapt resource value: 0x7f0d00e8
+			public const int B60 = 2131558632;
+			
+			// aapt resource value: 0x7f0d00e9
+			public const int B61 = 2131558633;
+			
+			// aapt resource value: 0x7f0d00ea
+			public const int B62 = 2131558634;
+			
+			// aapt resource value: 0x7f0d00eb
+			public const int B63 = 2131558635;
+			
+			// aapt resource value: 0x7f0d00ec
+			public const int B64 = 2131558636;
+			
+			// aapt resource value: 0x7f0d00ed
+			public const int B65 = 2131558637;
+			
+			// aapt resource value: 0x7f0d00ef
+			public const int B66 = 2131558639;
+			
+			// aapt resource value: 0x7f0d00f0
+			public const int B67 = 2131558640;
+			
+			// aapt resource value: 0x7f0d00f1
+			public const int B68 = 2131558641;
 			
 			// aapt resource value: 0x7f0d00f2
-			public const int B70 = 2131558642;
-			
-			// aapt resource value: 0x7f0d00f3
-			public const int B71 = 2131558643;
-			
-			// aapt resource value: 0x7f0d00f4
-			public const int B72 = 2131558644;
-			
-			// aapt resource value: 0x7f0d00f5
-			public const int B73 = 2131558645;
-			
-			// aapt resource value: 0x7f0d00f6
-			public const int B74 = 2131558646;
-			
-			// aapt resource value: 0x7f0d00f7
-			public const int B75 = 2131558647;
-			
-			// aapt resource value: 0x7f0d00f8
-			public const int B76 = 2131558648;
-			
-			// aapt resource value: 0x7f0d00f9
-			public const int B77 = 2131558649;
-			
-			// aapt resource value: 0x7f0d00fa
-			public const int B78 = 2131558650;
-			
-			// aapt resource value: 0x7f0d00fc
-			public const int B79 = 2131558652;
+			public const int B69 = 2131558642;
 			
 			// aapt resource value: 0x7f0d00af
-			public const int B8 = 2131558575;
+			public const int B7 = 2131558575;
+			
+			// aapt resource value: 0x7f0d00f3
+			public const int B70 = 2131558643;
+			
+			// aapt resource value: 0x7f0d00f4
+			public const int B71 = 2131558644;
+			
+			// aapt resource value: 0x7f0d00f5
+			public const int B72 = 2131558645;
+			
+			// aapt resource value: 0x7f0d00f6
+			public const int B73 = 2131558646;
+			
+			// aapt resource value: 0x7f0d00f7
+			public const int B74 = 2131558647;
+			
+			// aapt resource value: 0x7f0d00f8
+			public const int B75 = 2131558648;
+			
+			// aapt resource value: 0x7f0d00f9
+			public const int B76 = 2131558649;
+			
+			// aapt resource value: 0x7f0d00fa
+			public const int B77 = 2131558650;
+			
+			// aapt resource value: 0x7f0d00fb
+			public const int B78 = 2131558651;
 			
 			// aapt resource value: 0x7f0d00fd
-			public const int B80 = 2131558653;
-			
-			// aapt resource value: 0x7f0d00fe
-			public const int B81 = 2131558654;
-			
-			// aapt resource value: 0x7f0d00ff
-			public const int B82 = 2131558655;
-			
-			// aapt resource value: 0x7f0d0100
-			public const int B83 = 2131558656;
-			
-			// aapt resource value: 0x7f0d0101
-			public const int B84 = 2131558657;
-			
-			// aapt resource value: 0x7f0d0102
-			public const int B85 = 2131558658;
-			
-			// aapt resource value: 0x7f0d0103
-			public const int B86 = 2131558659;
-			
-			// aapt resource value: 0x7f0d0104
-			public const int B87 = 2131558660;
-			
-			// aapt resource value: 0x7f0d0105
-			public const int B88 = 2131558661;
-			
-			// aapt resource value: 0x7f0d0106
-			public const int B89 = 2131558662;
+			public const int B79 = 2131558653;
 			
 			// aapt resource value: 0x7f0d00b0
-			public const int B9 = 2131558576;
+			public const int B8 = 2131558576;
+			
+			// aapt resource value: 0x7f0d00fe
+			public const int B80 = 2131558654;
+			
+			// aapt resource value: 0x7f0d00ff
+			public const int B81 = 2131558655;
+			
+			// aapt resource value: 0x7f0d0100
+			public const int B82 = 2131558656;
+			
+			// aapt resource value: 0x7f0d0101
+			public const int B83 = 2131558657;
+			
+			// aapt resource value: 0x7f0d0102
+			public const int B84 = 2131558658;
+			
+			// aapt resource value: 0x7f0d0103
+			public const int B85 = 2131558659;
+			
+			// aapt resource value: 0x7f0d0104
+			public const int B86 = 2131558660;
+			
+			// aapt resource value: 0x7f0d0105
+			public const int B87 = 2131558661;
+			
+			// aapt resource value: 0x7f0d0106
+			public const int B88 = 2131558662;
 			
 			// aapt resource value: 0x7f0d0107
-			public const int B90 = 2131558663;
+			public const int B89 = 2131558663;
+			
+			// aapt resource value: 0x7f0d00b1
+			public const int B9 = 2131558577;
 			
 			// aapt resource value: 0x7f0d0108
-			public const int B91 = 2131558664;
+			public const int B90 = 2131558664;
 			
-			// aapt resource value: 0x7f0d010a
-			public const int B92 = 2131558666;
+			// aapt resource value: 0x7f0d0109
+			public const int B91 = 2131558665;
 			
 			// aapt resource value: 0x7f0d010b
-			public const int B93 = 2131558667;
+			public const int B92 = 2131558667;
 			
 			// aapt resource value: 0x7f0d010c
-			public const int B94 = 2131558668;
+			public const int B93 = 2131558668;
 			
 			// aapt resource value: 0x7f0d010d
-			public const int B95 = 2131558669;
+			public const int B94 = 2131558669;
 			
 			// aapt resource value: 0x7f0d010e
-			public const int B96 = 2131558670;
+			public const int B95 = 2131558670;
 			
 			// aapt resource value: 0x7f0d010f
-			public const int B97 = 2131558671;
+			public const int B96 = 2131558671;
 			
 			// aapt resource value: 0x7f0d0110
-			public const int B98 = 2131558672;
+			public const int B97 = 2131558672;
 			
 			// aapt resource value: 0x7f0d0111
-			public const int B99 = 2131558673;
+			public const int B98 = 2131558673;
+			
+			// aapt resource value: 0x7f0d0112
+			public const int B99 = 2131558674;
 			
 			// aapt resource value: 0x7f0d0033
 			public const int CTRL = 2131558451;
@@ -5978,8 +5978,8 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0037
 			public const int SYM = 2131558455;
 			
-			// aapt resource value: 0x7f0d01dc
-			public const int action0 = 2131558876;
+			// aapt resource value: 0x7f0d01dd
+			public const int action0 = 2131558877;
 			
 			// aapt resource value: 0x7f0d007c
 			public const int action_bar = 2131558524;
@@ -6002,17 +6002,17 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d005a
 			public const int action_bar_title = 2131558490;
 			
-			// aapt resource value: 0x7f0d01d9
-			public const int action_container = 2131558873;
+			// aapt resource value: 0x7f0d01da
+			public const int action_container = 2131558874;
 			
 			// aapt resource value: 0x7f0d007d
 			public const int action_context_bar = 2131558525;
 			
-			// aapt resource value: 0x7f0d01e0
-			public const int action_divider = 2131558880;
+			// aapt resource value: 0x7f0d01e1
+			public const int action_divider = 2131558881;
 			
-			// aapt resource value: 0x7f0d01da
-			public const int action_image = 2131558874;
+			// aapt resource value: 0x7f0d01db
+			public const int action_image = 2131558875;
 			
 			// aapt resource value: 0x7f0d0003
 			public const int action_menu_divider = 2131558403;
@@ -6029,17 +6029,17 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d005c
 			public const int action_mode_close_button = 2131558492;
 			
-			// aapt resource value: 0x7f0d01db
-			public const int action_text = 2131558875;
+			// aapt resource value: 0x7f0d01dc
+			public const int action_text = 2131558876;
 			
-			// aapt resource value: 0x7f0d01e9
-			public const int actions = 2131558889;
+			// aapt resource value: 0x7f0d01ea
+			public const int actions = 2131558890;
 			
 			// aapt resource value: 0x7f0d005d
 			public const int activity_chooser_view_content = 2131558493;
 			
-			// aapt resource value: 0x7f0d00a6
-			public const int adView = 2131558566;
+			// aapt resource value: 0x7f0d00a7
+			public const int adView = 2131558567;
 			
 			// aapt resource value: 0x7f0d0027
 			public const int add = 2131558439;
@@ -6077,8 +6077,8 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0063
 			public const int buttonPanel = 2131558499;
 			
-			// aapt resource value: 0x7f0d01dd
-			public const int cancel_action = 2131558877;
+			// aapt resource value: 0x7f0d01de
+			public const int cancel_action = 2131558878;
 			
 			// aapt resource value: 0x7f0d0045
 			public const int center = 2131558469;
@@ -6092,8 +6092,8 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0073
 			public const int checkbox = 2131558515;
 			
-			// aapt resource value: 0x7f0d01e5
-			public const int chronometer = 2131558885;
+			// aapt resource value: 0x7f0d01e6
+			public const int chronometer = 2131558886;
 			
 			// aapt resource value: 0x7f0d00a2
 			public const int chronometer1 = 2131558562;
@@ -6152,8 +6152,8 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0030
 			public const int end = 2131558448;
 			
-			// aapt resource value: 0x7f0d01eb
-			public const int end_padder = 2131558891;
+			// aapt resource value: 0x7f0d01ec
+			public const int end_padder = 2131558892;
 			
 			// aapt resource value: 0x7f0d003f
 			public const int enterAlways = 2131558463;
@@ -6206,8 +6206,8 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0062
 			public const int icon = 2131558498;
 			
-			// aapt resource value: 0x7f0d01ea
-			public const int icon_group = 2131558890;
+			// aapt resource value: 0x7f0d01eb
+			public const int icon_group = 2131558891;
 			
 			// aapt resource value: 0x7f0d003a
 			public const int ifRoom = 2131558458;
@@ -6215,8 +6215,8 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d005f
 			public const int image = 2131558495;
 			
-			// aapt resource value: 0x7f0d01e6
-			public const int info = 2131558886;
+			// aapt resource value: 0x7f0d01e7
+			public const int info = 2131558887;
 			
 			// aapt resource value: 0x7f0d0059
 			public const int italic = 2131558489;
@@ -6242,41 +6242,44 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0061
 			public const int list_item = 2131558497;
 			
-			// aapt resource value: 0x7f0d01ec
-			public const int main_appbar = 2131558892;
+			// aapt resource value: 0x7f0d01ed
+			public const int main_appbar = 2131558893;
+			
+			// aapt resource value: 0x7f0d01f0
+			public const int main_scrollview = 2131558896;
 			
 			// aapt resource value: 0x7f0d01ef
-			public const int main_scrollview = 2131558895;
+			public const int main_tablayout = 2131558895;
 			
 			// aapt resource value: 0x7f0d01ee
-			public const int main_tablayout = 2131558894;
+			public const int main_toolbar = 2131558894;
 			
-			// aapt resource value: 0x7f0d01ed
-			public const int main_toolbar = 2131558893;
+			// aapt resource value: 0x7f0d01fc
+			public const int masked = 2131558908;
 			
-			// aapt resource value: 0x7f0d01fa
-			public const int masked = 2131558906;
-			
-			// aapt resource value: 0x7f0d01df
-			public const int media_actions = 2131558879;
-			
-			// aapt resource value: 0x7f0d01f4
-			public const int menu_about = 2131558900;
+			// aapt resource value: 0x7f0d01e0
+			public const int media_actions = 2131558880;
 			
 			// aapt resource value: 0x7f0d01f5
-			public const int menu_exit = 2131558901;
-			
-			// aapt resource value: 0x7f0d01f8
-			public const int menu_reset = 2131558904;
+			public const int menu_about = 2131558901;
 			
 			// aapt resource value: 0x7f0d01f7
-			public const int menu_sound = 2131558903;
+			public const int menu_clear = 2131558903;
 			
 			// aapt resource value: 0x7f0d01f6
-			public const int menu_vibrate = 2131558902;
+			public const int menu_exit = 2131558902;
 			
-			// aapt resource value: 0x7f0d01f3
-			public const int message = 2131558899;
+			// aapt resource value: 0x7f0d01fa
+			public const int menu_reset = 2131558906;
+			
+			// aapt resource value: 0x7f0d01f9
+			public const int menu_sound = 2131558905;
+			
+			// aapt resource value: 0x7f0d01f8
+			public const int menu_vibrate = 2131558904;
+			
+			// aapt resource value: 0x7f0d01f4
+			public const int message = 2131558900;
 			
 			// aapt resource value: 0x7f0d0031
 			public const int middle = 2131558449;
@@ -6284,80 +6287,80 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0053
 			public const int mini = 2131558483;
 			
-			// aapt resource value: 0x7f0d01cb
-			public const int mr_art = 2131558859;
-			
-			// aapt resource value: 0x7f0d01c0
-			public const int mr_chooser_list = 2131558848;
-			
-			// aapt resource value: 0x7f0d01c3
-			public const int mr_chooser_route_desc = 2131558851;
+			// aapt resource value: 0x7f0d01cc
+			public const int mr_art = 2131558860;
 			
 			// aapt resource value: 0x7f0d01c1
-			public const int mr_chooser_route_icon = 2131558849;
-			
-			// aapt resource value: 0x7f0d01c2
-			public const int mr_chooser_route_name = 2131558850;
-			
-			// aapt resource value: 0x7f0d01bf
-			public const int mr_chooser_title = 2131558847;
-			
-			// aapt resource value: 0x7f0d01c8
-			public const int mr_close = 2131558856;
-			
-			// aapt resource value: 0x7f0d01ce
-			public const int mr_control_divider = 2131558862;
-			
-			// aapt resource value: 0x7f0d01d4
-			public const int mr_control_playback_ctrl = 2131558868;
-			
-			// aapt resource value: 0x7f0d01d7
-			public const int mr_control_subtitle = 2131558871;
-			
-			// aapt resource value: 0x7f0d01d6
-			public const int mr_control_title = 2131558870;
-			
-			// aapt resource value: 0x7f0d01d5
-			public const int mr_control_title_container = 2131558869;
-			
-			// aapt resource value: 0x7f0d01c9
-			public const int mr_custom_control = 2131558857;
-			
-			// aapt resource value: 0x7f0d01ca
-			public const int mr_default_control = 2131558858;
-			
-			// aapt resource value: 0x7f0d01c5
-			public const int mr_dialog_area = 2131558853;
+			public const int mr_chooser_list = 2131558849;
 			
 			// aapt resource value: 0x7f0d01c4
-			public const int mr_expandable_area = 2131558852;
+			public const int mr_chooser_route_desc = 2131558852;
 			
-			// aapt resource value: 0x7f0d01d8
-			public const int mr_group_expand_collapse = 2131558872;
+			// aapt resource value: 0x7f0d01c2
+			public const int mr_chooser_route_icon = 2131558850;
 			
-			// aapt resource value: 0x7f0d01cc
-			public const int mr_media_main_control = 2131558860;
+			// aapt resource value: 0x7f0d01c3
+			public const int mr_chooser_route_name = 2131558851;
 			
-			// aapt resource value: 0x7f0d01c7
-			public const int mr_name = 2131558855;
+			// aapt resource value: 0x7f0d01c0
+			public const int mr_chooser_title = 2131558848;
 			
-			// aapt resource value: 0x7f0d01cd
-			public const int mr_playback_control = 2131558861;
-			
-			// aapt resource value: 0x7f0d01c6
-			public const int mr_title_bar = 2131558854;
+			// aapt resource value: 0x7f0d01c9
+			public const int mr_close = 2131558857;
 			
 			// aapt resource value: 0x7f0d01cf
-			public const int mr_volume_control = 2131558863;
+			public const int mr_control_divider = 2131558863;
+			
+			// aapt resource value: 0x7f0d01d5
+			public const int mr_control_playback_ctrl = 2131558869;
+			
+			// aapt resource value: 0x7f0d01d8
+			public const int mr_control_subtitle = 2131558872;
+			
+			// aapt resource value: 0x7f0d01d7
+			public const int mr_control_title = 2131558871;
+			
+			// aapt resource value: 0x7f0d01d6
+			public const int mr_control_title_container = 2131558870;
+			
+			// aapt resource value: 0x7f0d01ca
+			public const int mr_custom_control = 2131558858;
+			
+			// aapt resource value: 0x7f0d01cb
+			public const int mr_default_control = 2131558859;
+			
+			// aapt resource value: 0x7f0d01c6
+			public const int mr_dialog_area = 2131558854;
+			
+			// aapt resource value: 0x7f0d01c5
+			public const int mr_expandable_area = 2131558853;
+			
+			// aapt resource value: 0x7f0d01d9
+			public const int mr_group_expand_collapse = 2131558873;
+			
+			// aapt resource value: 0x7f0d01cd
+			public const int mr_media_main_control = 2131558861;
+			
+			// aapt resource value: 0x7f0d01c8
+			public const int mr_name = 2131558856;
+			
+			// aapt resource value: 0x7f0d01ce
+			public const int mr_playback_control = 2131558862;
+			
+			// aapt resource value: 0x7f0d01c7
+			public const int mr_title_bar = 2131558855;
 			
 			// aapt resource value: 0x7f0d01d0
-			public const int mr_volume_group_list = 2131558864;
+			public const int mr_volume_control = 2131558864;
 			
-			// aapt resource value: 0x7f0d01d2
-			public const int mr_volume_item_icon = 2131558866;
+			// aapt resource value: 0x7f0d01d1
+			public const int mr_volume_group_list = 2131558865;
 			
 			// aapt resource value: 0x7f0d01d3
-			public const int mr_volume_slider = 2131558867;
+			public const int mr_volume_item_icon = 2131558867;
+			
+			// aapt resource value: 0x7f0d01d4
+			public const int mr_volume_slider = 2131558868;
 			
 			// aapt resource value: 0x7f0d0028
 			public const int multiply = 2131558440;
@@ -6374,14 +6377,14 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d001e
 			public const int normal = 2131558430;
 			
-			// aapt resource value: 0x7f0d01e8
-			public const int notification_background = 2131558888;
+			// aapt resource value: 0x7f0d01e9
+			public const int notification_background = 2131558889;
+			
+			// aapt resource value: 0x7f0d01e3
+			public const int notification_main_column = 2131558883;
 			
 			// aapt resource value: 0x7f0d01e2
-			public const int notification_main_column = 2131558882;
-			
-			// aapt resource value: 0x7f0d01e1
-			public const int notification_main_column_container = 2131558881;
+			public const int notification_main_column_container = 2131558882;
 			
 			// aapt resource value: 0x7f0d004c
 			public const int parallax = 2131558476;
@@ -6407,11 +6410,11 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d004a
 			public const int right = 2131558474;
 			
-			// aapt resource value: 0x7f0d01e7
-			public const int right_icon = 2131558887;
+			// aapt resource value: 0x7f0d01e8
+			public const int right_icon = 2131558888;
 			
-			// aapt resource value: 0x7f0d01e3
-			public const int right_side = 2131558883;
+			// aapt resource value: 0x7f0d01e4
+			public const int right_side = 2131558884;
 			
 			// aapt resource value: 0x7f0d000c
 			public const int save_image_matrix = 2131558412;
@@ -6473,14 +6476,14 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d008a
 			public const int select_dialog_listview = 2131558538;
 			
-			// aapt resource value: 0x7f0d01f0
-			public const int shellcontent_appbar = 2131558896;
+			// aapt resource value: 0x7f0d01f1
+			public const int shellcontent_appbar = 2131558897;
+			
+			// aapt resource value: 0x7f0d01f3
+			public const int shellcontent_scrollview = 2131558899;
 			
 			// aapt resource value: 0x7f0d01f2
-			public const int shellcontent_scrollview = 2131558898;
-			
-			// aapt resource value: 0x7f0d01f1
-			public const int shellcontent_toolbar = 2131558897;
+			public const int shellcontent_toolbar = 2131558898;
 			
 			// aapt resource value: 0x7f0d0074
 			public const int shortcut = 2131558516;
@@ -6524,8 +6527,8 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d004b
 			public const int start = 2131558475;
 			
-			// aapt resource value: 0x7f0d01de
-			public const int status_bar_latest_event_content = 2131558878;
+			// aapt resource value: 0x7f0d01df
+			public const int status_bar_latest_event_content = 2131558879;
 			
 			// aapt resource value: 0x7f0d0076
 			public const int submenuarrow = 2131558518;
@@ -6548,6 +6551,9 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d00a3
 			public const int textHiScore = 2131558563;
 			
+			// aapt resource value: 0x7f0d00a5
+			public const int textSec = 2131558565;
+			
 			// aapt resource value: 0x7f0d006a
 			public const int textSpacerNoButtons = 2131558506;
 			
@@ -6566,8 +6572,8 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0015
 			public const int textinput_error = 2131558421;
 			
-			// aapt resource value: 0x7f0d01e4
-			public const int time = 2131558884;
+			// aapt resource value: 0x7f0d01e5
+			public const int time = 2131558885;
 			
 			// aapt resource value: 0x7f0d001c
 			public const int title = 2131558428;
@@ -6578,68 +6584,68 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d006f
 			public const int title_template = 2131558511;
 			
-			// aapt resource value: 0x7f0d00a5
-			public const int toolbarAds = 2131558565;
+			// aapt resource value: 0x7f0d00a6
+			public const int toolbarAds = 2131558566;
 			
-			// aapt resource value: 0x7f0d00a7
-			public const int toolbarR1 = 2131558567;
+			// aapt resource value: 0x7f0d00a8
+			public const int toolbarR1 = 2131558568;
 			
-			// aapt resource value: 0x7f0d0125
-			public const int toolbarR10 = 2131558693;
+			// aapt resource value: 0x7f0d0126
+			public const int toolbarR10 = 2131558694;
 			
-			// aapt resource value: 0x7f0d0133
-			public const int toolbarR11 = 2131558707;
+			// aapt resource value: 0x7f0d0134
+			public const int toolbarR11 = 2131558708;
 			
-			// aapt resource value: 0x7f0d0141
-			public const int toolbarR12 = 2131558721;
+			// aapt resource value: 0x7f0d0142
+			public const int toolbarR12 = 2131558722;
 			
-			// aapt resource value: 0x7f0d014f
-			public const int toolbarR13 = 2131558735;
+			// aapt resource value: 0x7f0d0150
+			public const int toolbarR13 = 2131558736;
 			
-			// aapt resource value: 0x7f0d015d
-			public const int toolbarR14 = 2131558749;
+			// aapt resource value: 0x7f0d015e
+			public const int toolbarR14 = 2131558750;
 			
-			// aapt resource value: 0x7f0d016b
-			public const int toolbarR15 = 2131558763;
+			// aapt resource value: 0x7f0d016c
+			public const int toolbarR15 = 2131558764;
 			
-			// aapt resource value: 0x7f0d0179
-			public const int toolbarR16 = 2131558777;
+			// aapt resource value: 0x7f0d017a
+			public const int toolbarR16 = 2131558778;
 			
-			// aapt resource value: 0x7f0d0187
-			public const int toolbarR17 = 2131558791;
+			// aapt resource value: 0x7f0d0188
+			public const int toolbarR17 = 2131558792;
 			
-			// aapt resource value: 0x7f0d0195
-			public const int toolbarR18 = 2131558805;
+			// aapt resource value: 0x7f0d0196
+			public const int toolbarR18 = 2131558806;
 			
-			// aapt resource value: 0x7f0d01a3
-			public const int toolbarR19 = 2131558819;
+			// aapt resource value: 0x7f0d01a4
+			public const int toolbarR19 = 2131558820;
 			
-			// aapt resource value: 0x7f0d00b5
-			public const int toolbarR2 = 2131558581;
+			// aapt resource value: 0x7f0d00b6
+			public const int toolbarR2 = 2131558582;
 			
-			// aapt resource value: 0x7f0d01b1
-			public const int toolbarR20 = 2131558833;
+			// aapt resource value: 0x7f0d01b2
+			public const int toolbarR20 = 2131558834;
 			
-			// aapt resource value: 0x7f0d00c3
-			public const int toolbarR3 = 2131558595;
+			// aapt resource value: 0x7f0d00c4
+			public const int toolbarR3 = 2131558596;
 			
-			// aapt resource value: 0x7f0d00d1
-			public const int toolbarR4 = 2131558609;
+			// aapt resource value: 0x7f0d00d2
+			public const int toolbarR4 = 2131558610;
 			
-			// aapt resource value: 0x7f0d00df
-			public const int toolbarR5 = 2131558623;
+			// aapt resource value: 0x7f0d00e0
+			public const int toolbarR5 = 2131558624;
 			
-			// aapt resource value: 0x7f0d00ed
-			public const int toolbarR6 = 2131558637;
+			// aapt resource value: 0x7f0d00ee
+			public const int toolbarR6 = 2131558638;
 			
-			// aapt resource value: 0x7f0d00fb
-			public const int toolbarR7 = 2131558651;
+			// aapt resource value: 0x7f0d00fc
+			public const int toolbarR7 = 2131558652;
 			
-			// aapt resource value: 0x7f0d0109
-			public const int toolbarR8 = 2131558665;
+			// aapt resource value: 0x7f0d010a
+			public const int toolbarR8 = 2131558666;
 			
-			// aapt resource value: 0x7f0d0117
-			public const int toolbarR9 = 2131558679;
+			// aapt resource value: 0x7f0d0118
+			public const int toolbarR9 = 2131558680;
 			
 			// aapt resource value: 0x7f0d009e
 			public const int toolbarTop = 2131558558;
@@ -6680,11 +6686,11 @@ namespace BubbleWrap
 			// aapt resource value: 0x7f0d0016
 			public const int view_offset_helper = 2131558422;
 			
-			// aapt resource value: 0x7f0d01f9
-			public const int visible = 2131558905;
+			// aapt resource value: 0x7f0d01fb
+			public const int visible = 2131558907;
 			
-			// aapt resource value: 0x7f0d01d1
-			public const int volume_item_container = 2131558865;
+			// aapt resource value: 0x7f0d01d2
+			public const int volume_item_container = 2131558866;
 			
 			// aapt resource value: 0x7f0d003c
 			public const int withText = 2131558460;

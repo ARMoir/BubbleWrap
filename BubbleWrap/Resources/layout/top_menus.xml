@@ -14,6 +14,11 @@
        android:title="Exit" />
   <item
        android:theme="@android:style/Theme.Material"
+       android:id="@+id/menu_clear"
+       android:showAsAction="never"
+       android:title="Clear Score" />
+  <item
+       android:theme="@android:style/Theme.Material"
        android:id="@+id/menu_vibrate"
        android:icon="@drawable/vibrate"
        android:showAsAction="always"

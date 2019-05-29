@@ -278,6 +278,7 @@ namespace BubbleWrap
         public static bool B258B = false;
         public static bool B259B = false;
         public static bool B260B = false;
+        public static bool ClearScore = false;
         public static bool ResetBool = false;
         public static bool SoundBool = true;
         public static bool VibrateBool = true;
@@ -362,6 +363,13 @@ namespace BubbleWrap
                 ResetBool = true;
 
                 Toast.MakeText(this, "Resetting", ToastLength.Short).Show();
+            }
+
+            if (MenuItem == "Clear Score")
+            {
+
+                ClearScore = true;
+
             }
 
             return base.OnOptionsItemSelected(item);
@@ -1831,6 +1839,19 @@ namespace BubbleWrap
 
                     ResetBool = false;
                 }
+
+                if (ClearScore == true)
+                {
+                    Device.BeginInvokeOnMainThread(() =>
+                    {
+                        HiScore = "0";
+                        System.IO.File.WriteAllText(filePath, HiScore);
+                        HiScoreView.Text = HiScore.ToString();
+                    });
+
+                    ClearScore = false;
+                }
+
             }, null, TimeSpan.Zero, TimeSpan.FromSeconds(1));
 
 
