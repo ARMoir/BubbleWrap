@@ -291,6 +291,11 @@ namespace BubbleWrap
         public static string HiScore;
 
         //Top Menu
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="menu"></param>
+        /// <returns></returns>
         public override bool OnCreateOptionsMenu(IMenu menu)
         {
             MenuInflater.Inflate(Resource.Layout.top_menus, menu);
@@ -1257,10 +1262,10 @@ namespace BubbleWrap
             MediaPlayer Inflate = MediaPlayer.Create(this, Resource.Drawable.Inflate);
 
             //Prefrences
-            HiScore = Preferences.Get("HiScore", HiScore);
+            HiScore = Preferences.Get("HiScore", "0");
             HiScoreView.Text = HiScore.ToString();
-            VibrateBool = Preferences.Get("VibrateBool", VibrateBool);
-            SoundBool = Preferences.Get("SoundBool", SoundBool);
+            VibrateBool = Preferences.Get("VibrateBool", true);
+            SoundBool = Preferences.Get("SoundBool", true);
 
 
             //Reset Action
