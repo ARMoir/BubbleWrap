@@ -6549,7 +6549,10 @@ namespace BubbleWrap
 			public const int text2 = 2131558427;
 			
 			// aapt resource value: 0x7f0d00a3
-			public const int textHiScore = 2131558563;
+			public const int textBest = 2131558563;
+			
+			// aapt resource value: 0x7f0d00a0
+			public const int textPopped = 2131558560;
 			
 			// aapt resource value: 0x7f0d00a5
 			public const int textSec = 2131558565;
@@ -6559,9 +6562,6 @@ namespace BubbleWrap
 			
 			// aapt resource value: 0x7f0d0069
 			public const int textSpacerNoTitle = 2131558505;
-			
-			// aapt resource value: 0x7f0d00a0
-			public const int textView1 = 2131558560;
 			
 			// aapt resource value: 0x7f0d009a
 			public const int text_input_password_toggle = 2131558554;
