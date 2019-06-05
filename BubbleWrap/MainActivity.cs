@@ -669,7 +669,7 @@ namespace BubbleWrap
             TextView PercentView = FindViewById<TextView>(Resource.Id.PercentView);
             TextView HiScoreView = FindViewById<TextView>(Resource.Id.HiScoreView);
             TextView textPopped = FindViewById<TextView>(Resource.Id.textPopped);
-            TextView textBest = FindViewById<TextView>(Resource.Id.PercentView);
+            TextView textBest = FindViewById<TextView>(Resource.Id.textBest);
             TextView textSec = FindViewById<TextView>(Resource.Id.textSec);
             Chronometer chronometer1 = FindViewById<Chronometer>(Resource.Id.chronometer1);
 
