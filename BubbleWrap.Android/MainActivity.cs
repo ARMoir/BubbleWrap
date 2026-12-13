@@ -21,23 +21,22 @@ namespace BubbleWrap
         private ISharedPreferences Prefs => GetSharedPreferences(PackageName + ".xamarinessentials", FileCreationMode.Private);
 
         // Keep the original randomized pulse, but avoid imperceptibly short
-        // pulses and identify it to Android as foreground touch feedback.
+        // pulses and classify the simulated bubble pop as interactive game media.
         private void VibratePop()
         {
             int duration = rnd.Next(25, 200);
             try
             {
-                if (Build.VERSION.SdkInt >= BuildVersionCodes.S)
+                if (Build.VERSION.SdkInt >= BuildVersionCodes.Tiramisu)
                 {
                     var manager = GetSystemService(VibratorManagerService) as VibratorManager;
                     if (manager?.DefaultVibrator?.HasVibrator == true)
                     {
                         using var effect = VibrationEffect.CreateOneShot(duration, VibrationEffect.DefaultAmplitude);
                         using var combined = CombinedVibration.CreateParallel(effect);
-                        // CreateForUsage is available from API 33; use the
-                        // API 30 builder on Android 12/12L as well.
+                        // Android 13+ exposes the media vibration usage.
                         using var builder = new VibrationAttributes.Builder();
-                        using var attributes = builder.SetUsage((int)VibrationAttributesUsageType.Touch).Build();
+                        using var attributes = builder.SetUsage((int)VibrationAttributesUsageType.Media).Build();
                         manager.Vibrate(combined, attributes);
                         return;
                     }
@@ -51,7 +50,7 @@ namespace BubbleWrap
                 {
                     using var effect = VibrationEffect.CreateOneShot(duration, VibrationEffect.DefaultAmplitude);
                     using var attributes = new AudioAttributes.Builder()
-                        .SetUsage(AudioUsageKind.AssistanceSonification)
+                        .SetUsage(AudioUsageKind.Game)
                         .SetContentType(AudioContentType.Sonification)
                         .Build();
                     vibrator.Vibrate(effect, attributes);
