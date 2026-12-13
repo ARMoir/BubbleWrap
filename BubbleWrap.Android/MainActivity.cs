@@ -20,6 +20,54 @@ namespace BubbleWrap
         private MediaPlayer[] players = Array.Empty<MediaPlayer>();
         private ISharedPreferences Prefs => GetSharedPreferences(PackageName + ".xamarinessentials", FileCreationMode.Private);
 
+        // Keep the original randomized pulse, but avoid imperceptibly short
+        // pulses and identify it to Android as foreground touch feedback.
+        private void VibratePop()
+        {
+            int duration = rnd.Next(25, 200);
+            try
+            {
+                if (Build.VERSION.SdkInt >= BuildVersionCodes.S)
+                {
+                    var manager = GetSystemService(VibratorManagerService) as VibratorManager;
+                    if (manager?.DefaultVibrator?.HasVibrator == true)
+                    {
+                        using var effect = VibrationEffect.CreateOneShot(duration, VibrationEffect.DefaultAmplitude);
+                        using var combined = CombinedVibration.CreateParallel(effect);
+                        // CreateForUsage is available from API 33; use the
+                        // API 30 builder on Android 12/12L as well.
+                        using var builder = new VibrationAttributes.Builder();
+                        using var attributes = builder.SetUsage(VibrationAttributes.UsageTouch).Build();
+                        manager.Vibrate(combined, attributes);
+                        return;
+                    }
+                }
+
+                var vibrator = GetSystemService(VibratorService) as Vibrator;
+                if (vibrator?.HasVibrator != true)
+                    return;
+
+                if (Build.VERSION.SdkInt >= BuildVersionCodes.O)
+                {
+                    using var effect = VibrationEffect.CreateOneShot(duration, VibrationEffect.DefaultAmplitude);
+                    using var attributes = new AudioAttributes.Builder()
+                        .SetUsage(AudioUsageKind.AssistanceSonification)
+                        .SetContentType(AudioContentType.Sonification)
+                        .Build();
+                    vibrator.Vibrate(effect, attributes);
+                }
+                else
+                {
+                    vibrator.Vibrate(duration);
+                }
+            }
+            catch (Exception ex)
+            {
+                // A haptic failure should never prevent a bubble from counting.
+                Android.Util.Log.Warn("BubbleWrap", "Vibration failed: " + ex.Message);
+            }
+        }
+
         protected override void OnDestroy()
         {
             foreach (var player in players)
@@ -341,6 +389,7 @@ namespace BubbleWrap
                 {
                     VibrateBool = true;
                     Prefs.Edit().PutBoolean("VibrateBool", VibrateBool).Apply();
+                    VibratePop();
                     Toast.MakeText(this, "Vibrate: ON", ToastLength.Short).Show();
                 }
                 else
@@ -1532,15 +1581,7 @@ namespace BubbleWrap
                 //Vibrate
                 if (VibrateBool == true)
                 {
-                    int VibLength = rnd.Next(2, 200);
-                    var vibrator = (Vibrator)GetSystemService(VibratorService);
-                    if (vibrator != null && vibrator.HasVibrator)
-                    {
-                        if (Build.VERSION.SdkInt >= BuildVersionCodes.O)
-                            vibrator.Vibrate(VibrationEffect.CreateOneShot(VibLength, VibrationEffect.DefaultAmplitude));
-                        else
-                            vibrator.Vibrate(VibLength);
-                    }
+                    VibratePop();
                 }
 
                 //Count
