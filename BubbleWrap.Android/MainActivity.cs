@@ -25,6 +25,8 @@ namespace BubbleWrap
         private void VibratePop()
         {
             int duration = rnd.Next(25, 200);
+            // Android one-shot amplitude range is 1–255; avoid extremely weak pulses.
+            int strength = rnd.Next(64, 256);
             try
             {
                 if (Build.VERSION.SdkInt >= BuildVersionCodes.Tiramisu)
@@ -32,7 +34,9 @@ namespace BubbleWrap
                     var manager = GetSystemService(VibratorManagerService) as VibratorManager;
                     if (manager?.DefaultVibrator?.HasVibrator == true)
                     {
-                        using var effect = VibrationEffect.CreateOneShot(duration, VibrationEffect.DefaultAmplitude);
+                        int amplitude = manager.DefaultVibrator.HasAmplitudeControl
+                            ? strength : VibrationEffect.DefaultAmplitude;
+                        using var effect = VibrationEffect.CreateOneShot(duration, amplitude);
                         using var combined = CombinedVibration.CreateParallel(effect);
                         // Android 13+ exposes the media vibration usage.
                         using var builder = new VibrationAttributes.Builder();
@@ -48,7 +52,9 @@ namespace BubbleWrap
 
                 if (Build.VERSION.SdkInt >= BuildVersionCodes.O)
                 {
-                    using var effect = VibrationEffect.CreateOneShot(duration, VibrationEffect.DefaultAmplitude);
+                    int amplitude = vibrator.HasAmplitudeControl
+                        ? strength : VibrationEffect.DefaultAmplitude;
+                    using var effect = VibrationEffect.CreateOneShot(duration, amplitude);
                     using var attributes = new AudioAttributes.Builder()
                         .SetUsage(AudioUsageKind.Game)
                         .SetContentType(AudioContentType.Sonification)
