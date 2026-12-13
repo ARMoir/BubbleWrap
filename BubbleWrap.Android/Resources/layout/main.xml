@@ -11,63 +11,63 @@
         android:id="@+id/toolbarTop">
         <TextView
             android:text="0"
-            android:textSize="12sp" android:singleLine="true"
+            android:textSize="15sp" android:singleLine="true"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:id="@+id/PoppedCountView"
             android:textColor="@android:color/background_dark"
-            android:layout_marginRight="3dp" />
+            android:layout_marginRight="2dp" />
         <TextView
             android:text="Popped "
-            android:textSize="12sp" android:singleLine="true"
+            android:textSize="15sp" android:singleLine="true"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:id="@+id/textPopped"
             android:textColor="@android:color/background_dark"
             android:layout_marginLeft="0.0dp"
-            android:layout_marginRight="3dp" />
+            android:layout_marginRight="2dp" />
         <TextView
             android:text="0%"
-            android:textSize="12sp" android:singleLine="true"
+            android:textSize="15sp" android:singleLine="true"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:id="@+id/PercentView"
             android:textColor="@android:color/background_dark"
-            android:layout_marginRight="3dp" />
+            android:layout_marginRight="2dp" />
         <Chronometer
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:id="@+id/chronometer1"
             android:textColor="@android:color/background_dark"
-            android:textSize="12sp" android:singleLine="true"
+            android:textSize="15sp" android:singleLine="true"
             android:layout_marginLeft="0.0dp"
-            android:layout_marginRight="3dp" />
+            android:layout_marginRight="2dp" />
         <TextView
             android:text="Best:"
-            android:textSize="12sp" android:singleLine="true"
+            android:textSize="15sp" android:singleLine="true"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:id="@+id/textBest"
             android:textColor="@android:color/background_dark"
             android:layout_marginLeft="0.0dp"
-            android:layout_marginRight="3dp" />
+            android:layout_marginRight="2dp" />
         <TextView
             android:text="0"
-            android:textSize="12sp" android:singleLine="true"
+            android:textSize="15sp" android:singleLine="true"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:id="@+id/HiScoreView"
             android:textColor="@android:color/background_dark"
-            android:layout_marginRight="3dp" />
+            android:layout_marginRight="2dp" />
         <TextView
             android:text="s"
-            android:textSize="12sp" android:singleLine="true"
+            android:textSize="15sp" android:singleLine="true"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:id="@+id/textSec"
             android:textColor="@android:color/background_dark"
             android:layout_marginLeft="0.0dp"
-            android:layout_marginRight="3dp" />
+            android:layout_marginRight="2dp" />
     </LinearLayout>
     <LinearLayout android:orientation="horizontal" android:gravity="center_vertical"
         android:layout_width="match_parent"

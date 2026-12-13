@@ -6,8 +6,8 @@
     <AssemblyName>BubbleWrap</AssemblyName>
     <ApplicationId>com.bubblewrap.bubblewrap</ApplicationId>
     <ApplicationTitle>BubbleWrap</ApplicationTitle>
-    <ApplicationVersion>17</ApplicationVersion>
-    <ApplicationDisplayVersion>1.9.6.6</ApplicationDisplayVersion>
+    <ApplicationVersion>18</ApplicationVersion>
+    <ApplicationDisplayVersion>1.9.6.7</ApplicationDisplayVersion>
     <SupportedOSPlatformVersion>23</SupportedOSPlatformVersion>
     <RuntimeIdentifier>android-arm64</RuntimeIdentifier>
     <UseCurrentRuntimeIdentifier>false</UseCurrentRuntimeIdentifier>

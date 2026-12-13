@@ -11,7 +11,7 @@ using System.IO;
 
 namespace BubbleWrap
 {
-    [Activity(Label = "BubbleWrap", MainLauncher = true, Exported = true, Icon = "@drawable/ic_launcher", ScreenOrientation = ScreenOrientation.Portrait)]
+    [Activity(Label = "BubbleWrap", MainLauncher = true, Exported = true, Icon = "@mipmap/ic_launcher", ScreenOrientation = ScreenOrientation.Portrait)]
     public class MainActivity : Activity
     {
 
@@ -37,7 +37,7 @@ namespace BubbleWrap
                         // CreateForUsage is available from API 33; use the
                         // API 30 builder on Android 12/12L as well.
                         using var builder = new VibrationAttributes.Builder();
-                        using var attributes = builder.SetUsage(VibrationAttributes.UsageTouch).Build();
+                        using var attributes = builder.SetUsage((int)VibrationAttributesUsageType.Touch).Build();
                         manager.Vibrate(combined, attributes);
                         return;
                     }
